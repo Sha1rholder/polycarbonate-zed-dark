@@ -148,6 +148,10 @@
 					"string": {
 						"color": "#DDB"
 					},
+					"string.doc": {
+						"color": "#7D7",
+						"background_color": "#0001"
+					},
 					"string.escape": {
 						"color": "#8c8b88ff"
 					},
@@ -362,6 +366,10 @@
 					},
 					"string": {
 						"color": "#a9d94bff"
+					},
+					"string.doc": {
+						"color": "#7D7",
+						"background_color": "#0001"
 					},
 					"string.escape": {
 						"color": "#8c8b88ff"
@@ -581,6 +589,10 @@
 					"string": {
 						"color": "#b8bb25ff"
 					},
+					"string.doc": {
+						"color": "#7D7",
+						"background_color": "#0001"
+					},
 					"string.escape": {
 						"color": "#c6b697ff"
 					},
@@ -798,6 +810,10 @@
 					},
 					"string": {
 						"color": "#a1c181ff"
+					},
+					"string.doc": {
+						"color": "#7D7",
+						"background_color": "#0001"
 					},
 					"string.escape": {
 						"color": "#878e98ff"
